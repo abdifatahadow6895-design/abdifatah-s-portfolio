@@ -1,4 +1,21 @@
-export const experience = [
+export interface ExperienceItem {
+  id: string;
+  title: string;
+  company: string;
+  dates: string;
+  badge: string;
+  bullets: string[];
+}
+
+export interface TimelineItem {
+  id: string;
+  year: string;
+  title: string;
+  place: string;
+  detail: string;
+}
+
+export const experience: ExperienceItem[] = [
   {
     id: "lead",
     title: "Full Stack Software Developer",
@@ -29,7 +46,7 @@ export const experience = [
   },
 ];
 
-export const timeline = [
+export const timeline: TimelineItem[] = [
   {
     id: "bootcamp",
     year: "2024 — Present",

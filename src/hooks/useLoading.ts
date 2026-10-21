@@ -1,11 +1,17 @@
 import { useEffect, useState } from "react";
 
-export function useLoading(minDuration = 1200) {
+interface LocalDataState<T> {
+  data: T | null;
+  loading: boolean;
+  error: string;
+}
+
+export function useLoading(minDuration = 1200): boolean {
   const [isLoading, setIsLoading] = useState(true);
 
   useEffect(() => {
     let cancelled = false;
-    let timeoutId;
+    let timeoutId: number | undefined;
 
     const finish = () => {
       if (cancelled) return;
@@ -31,8 +37,8 @@ export function useLoading(minDuration = 1200) {
   return isLoading;
 }
 
-export function useLocalData(loadFn, delay = 280) {
-  const [state, setState] = useState({
+export function useLocalData<T>(loadFn: () => T, delay = 280): LocalDataState<T> {
+  const [state, setState] = useState<LocalDataState<T>>({
     data: null,
     loading: true,
     error: "",
@@ -44,7 +50,7 @@ export function useLocalData(loadFn, delay = 280) {
       try {
         const data = loadFn();
         if (!cancelled) setState({ data, loading: false, error: "" });
-      } catch (error) {
+      } catch (error: unknown) {
         if (!cancelled) {
           setState({
             data: null,

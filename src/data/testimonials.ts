@@ -1,4 +1,11 @@
-export const testimonials = [
+export interface Testimonial {
+  id: string;
+  quote: string;
+  name: string;
+  role: string;
+}
+
+export const testimonials: Testimonial[] = [
   {
     id: "mohamed",
     quote: "The product felt polished from day one and the engineering quality was exceptional.",

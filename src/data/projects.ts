@@ -1,4 +1,14 @@
-export const projects = [
+export interface Project {
+  id: string;
+  title: string;
+  category: string;
+  description: string;
+  tech: string[];
+  github: string;
+  demo: string;
+}
+
+export const projects: Project[] = [
   {
     id: "school",
     title: "School Management System",

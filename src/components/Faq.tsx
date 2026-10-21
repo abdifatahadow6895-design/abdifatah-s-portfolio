@@ -4,7 +4,7 @@ import { faqs } from "../data/services";
 import "./Faq.css";
 
 export default function Faq() {
-  const [open, setOpen] = useState(faqs[0].id);
+  const [open, setOpen] = useState<string>(faqs[0]?.id ?? "");
 
   return (
     <section className="section" id="faq" aria-labelledby="faq-title">

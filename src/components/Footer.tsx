@@ -2,7 +2,12 @@ import { ArrowUp } from "lucide-react";
 import { profile } from "../data/profile";
 import "./Footer.css";
 
-const links = [
+interface FooterLink {
+  href: string;
+  label: string;
+}
+
+const links: FooterLink[] = [
   { href: "#about", label: "About" },
   { href: "#skills", label: "Skills" },
   { href: "#projects", label: "Projects" },

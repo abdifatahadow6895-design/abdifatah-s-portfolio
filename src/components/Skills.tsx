@@ -1,8 +1,8 @@
-import { Code2, Database, Server, Settings2 } from "lucide-react";
-import { skillGroups } from "../data/skills";
+import { Code2, Database, Server, Settings2, type LucideIcon } from "lucide-react";
+import { skillGroups, type SkillGroupId } from "../data/skills";
 import "./Skills.css";
 
-const icons = {
+const icons: Record<SkillGroupId, LucideIcon> = {
   frontend: Code2,
   backend: Server,
   databases: Database,
@@ -22,7 +22,7 @@ export default function Skills() {
       </header>
       <div className="skills__grid">
         {skillGroups.map((group) => {
-          const Icon = icons[group.id] || Code2;
+          const Icon = icons[group.id];
           return (
             <article className="skill-card panel" key={group.id}>
               <div className="skill-card__title">

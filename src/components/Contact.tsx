@@ -1,24 +1,36 @@
-import { useState } from "react";
+import { useState, type ChangeEvent, type FormEvent } from "react";
 import { Mail, MapPin, Phone } from "lucide-react";
 import { profile } from "../data/profile";
 import "./Contact.css";
 
-const initial = { name: "", email: "", message: "" };
+interface ContactFormValues {
+  name: string;
+  email: string;
+  message: string;
+}
+
+type ContactFormErrors = Partial<Record<keyof ContactFormValues, string>>;
+
+const initial: ContactFormValues = { name: "", email: "", message: "" };
 
 export default function Contact() {
-  const [values, setValues] = useState(initial);
-  const [errors, setErrors] = useState({});
+  const [values, setValues] = useState<ContactFormValues>(initial);
+  const [errors, setErrors] = useState<ContactFormErrors>({});
   const [status, setStatus] = useState("");
   const [submitting, setSubmitting] = useState(false);
 
-  const update = (event) => {
+  const isFormField = (name: string): name is keyof ContactFormValues =>
+    name === "name" || name === "email" || name === "message";
+
+  const update = (event: ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
     const { name, value } = event.target;
+    if (!isFormField(name)) return;
     setValues((current) => ({ ...current, [name]: value }));
   };
 
-  const onSubmit = (event) => {
+  const onSubmit = (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
-    const next = {};
+    const next: ContactFormErrors = {};
     if (!values.name.trim()) next.name = "Please enter your name.";
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(values.email)) next.email = "Enter a valid email address.";
     if (values.message.trim().length < 12) next.message = "Please write a short message.";

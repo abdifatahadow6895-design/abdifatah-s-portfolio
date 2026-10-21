@@ -1,4 +1,36 @@
-export const profile = {
+export type SocialId = "github" | "linkedin" | "email";
+
+export interface SocialLink {
+  id: SocialId;
+  label: string;
+  href: string;
+}
+
+export interface NavLink {
+  id: string;
+  label: string;
+}
+
+export interface Profile {
+  name: string;
+  firstName: string;
+  lastName: string;
+  initials: string;
+  title: string;
+  location: string;
+  email: string;
+  phone: string;
+  phoneHref: string;
+  whatsapp: string;
+  image: string;
+  resumeUrl: string;
+  resumeDownloadName: string;
+  availability: string;
+  intro: string;
+  socials: SocialLink[];
+}
+
+export const profile: Profile = {
   name: "Abdifatah Hussein Bashir",
   firstName: "Abdifatah",
   lastName: "Hussein Bashir",
@@ -22,7 +54,7 @@ export const profile = {
   ],
 };
 
-export const navLinks = [
+export const navLinks: NavLink[] = [
   { id: "about", label: "About" },
   { id: "skills", label: "Skills" },
   { id: "experience", label: "Experience" },

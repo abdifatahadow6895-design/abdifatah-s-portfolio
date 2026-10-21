@@ -1,4 +1,22 @@
-export const skillGroups = [
+export type SkillGroupId = "frontend" | "backend" | "databases" | "devops";
+
+export interface Skill {
+  name: string;
+  level: number;
+}
+
+export interface SkillGroup {
+  id: SkillGroupId;
+  title: string;
+  skills: Skill[];
+}
+
+export interface Stat {
+  value: string;
+  label: string;
+}
+
+export const skillGroups: SkillGroup[] = [
   {
     id: "frontend",
     title: "Frontend",
@@ -44,7 +62,7 @@ export const skillGroups = [
   },
 ];
 
-export const aboutTags = [
+export const aboutTags: string[] = [
   "React",
   "TypeScript",
   "JavaScript",
@@ -68,7 +86,7 @@ export const aboutTags = [
   "Netlify",
 ];
 
-export const stats = [
+export const stats: Stat[] = [
   { value: "2+", label: "Years Coding" },
   { value: "10+", label: "Projects Built" },
   { value: "8+", label: "Technologies" },

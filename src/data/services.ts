@@ -1,4 +1,34 @@
-export const services = [
+export interface Service {
+  id: string;
+  title: string;
+  description: string;
+}
+
+export interface Certification {
+  id: string;
+  issuer: string;
+  name: string;
+}
+
+export interface GithubStat {
+  id: string;
+  value: string;
+  label: string;
+}
+
+export interface LanguageStat {
+  name: string;
+  level: number;
+  color: string;
+}
+
+export interface FaqItem {
+  id: string;
+  question: string;
+  answer: string;
+}
+
+export const services: Service[] = [
   {
     id: "product",
     title: "Product Engineering",
@@ -52,20 +82,20 @@ export const services = [
   },
 ];
 
-export const certifications = [
+export const certifications: Certification[] = [
   { id: "react", issuer: "Modern Web Academy", name: "React & TypeScript Mastery" },
   { id: "node", issuer: "Developer Institute", name: "Node.js Backend Development" },
   { id: "ux", issuer: "UX Lab", name: "Product Design Fundamentals" },
 ];
 
-export const githubStats = [
+export const githubStats: GithubStat[] = [
   { id: "repos", value: "10+", label: "Public Repositories" },
   { id: "commits", value: "200+", label: "Contributions (2024)" },
   { id: "tech", value: "15+", label: "Technologies Used" },
   { id: "projects", value: "10+", label: "Projects Completed" },
 ];
 
-export const languages = [
+export const languages: LanguageStat[] = [
   { name: "TypeScript", level: 92, color: "#38bdf8" },
   { name: "JavaScript", level: 74, color: "#fbbf24" },
   { name: "HTML/CSS", level: 58, color: "#fb923c" },
@@ -73,7 +103,7 @@ export const languages = [
   { name: "Other", level: 12, color: "#94a3b8" },
 ];
 
-export const faqs = [
+export const faqs: FaqItem[] = [
   {
     id: "stack",
     question: "What technologies do you specialize in?",

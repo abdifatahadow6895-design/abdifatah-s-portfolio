@@ -1,5 +1,6 @@
+import type { ComponentType } from "react";
 import { ArrowRight, Download, Mail } from "lucide-react";
-import { profile } from "../data/profile";
+import { profile, type SocialId } from "../data/profile";
 import "./Hero.css";
 
 function GitHubIcon() {
@@ -24,7 +25,7 @@ function LinkedInIcon() {
   );
 }
 
-const icons = {
+const icons: Record<SocialId, ComponentType<{ size?: number }>> = {
   github: GitHubIcon,
   linkedin: LinkedInIcon,
   email: Mail,
