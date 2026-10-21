@@ -1,74 +1,58 @@
-# React + TypeScript + Vite
+# Abdifatah Hussein Bashir — Developer Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, fully responsive developer portfolio built with React, Vite, and CSS3. Dark navy background, electric-blue and cyan accents, smooth scrolling, and a short first-load animation.
 
-Currently, two official plugins are available:
+## Run locally
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+npm install
+npm run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+Then open the URL Vite prints (usually `http://localhost:5173`).
+
+```bash
+npm run build
+npm run preview
+```
+
+## Project structure
+
+- `public/images/` — profile photo, CV image, and other static images
+- `public/icons/` — brand icons
+- `public/resume.pdf` — optional PDF resume file
+- `src/components/` — one component + CSS file per section
+- `src/data/` — replaceable content (projects, skills, experience, testimonials)
+- `src/hooks/useLoading.js` — first-load and short data-loading states
+- `src/styles/` — design tokens, global styles, and shared responsive rules
+
+## Customize your details
+
+1. **Name, title, bio, email, photo, CV** — edit `src/data/profile.js`.
+2. **Profile image** — replace `public/images/profile.png`.
+3. **Resume / CV** — replace `public/images/cv.png` or put a PDF in `public/resume.pdf`, then update `resumeUrl` and `resumeDownloadName` in `src/data/profile.js`.
+4. **Projects** — add an object to the array in `src/data/projects.js`:
 
 ```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+{
+  id: "my-app",
+  title: "My App",
+  category: "Product",
+  description: "What it does.",
+  tech: ["React", "Node.js"],
+  github: "https://github.com/your/repo",
+  demo: "https://your-live-demo.com",
+}
 ```
-# abdifatah-s-portfolio
+
+Leave `demo` as `""` to show “Live demo coming soon”.
+5. **Skills, experience, testimonials** — edit the matching files in `src/data/`.
+6. **Social links** — update `profile.socials` in `src/data/profile.js`.
+
+## Contact form
+
+The form validates locally, then opens your email app with a `mailto:` link. It does **not** send messages by itself because no backend or email service is configured.
+
+## Notes
+
+Replace sample GitHub, LinkedIn, and project URLs with your own before publishing.
