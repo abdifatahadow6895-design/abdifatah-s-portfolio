@@ -1,1 +1,71 @@
-/* layout lives in styles/site.css */
+.project-card__media {
+  margin: -22px -22px 18px;
+  border-radius: 20px 20px 0 0;
+  overflow: hidden;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.15);
+}
+
+.project-card__media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 200px;
+  object-fit: cover;
+  background: #06101f;
+}
+
+.project-card__meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.project-card__status {
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(148, 163, 184, 0.3);
+  color: #cbd5e1;
+}
+
+.project-card__status--completed {
+  border-color: rgba(94, 234, 212, 0.45);
+  color: #5eead4;
+  background: rgba(34, 211, 238, 0.08);
+}
+
+.project-card__status--in-development {
+  border-color: rgba(251, 191, 36, 0.45);
+  color: #fcd34d;
+  background: rgba(251, 191, 36, 0.08);
+}
+
+.project-card__status--planned {
+  color: #94a3b8;
+}
+
+.project-card__features {
+  margin-top: 14px;
+}
+
+.project-card__features-label {
+  margin: 0 0 6px;
+  font-size: 0.78rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #67e8f9;
+}
+
+.project-card__features ul {
+  margin: 0;
+  padding-left: 18px;
+  color: #c5d4e8;
+  font-size: 0.9rem;
+}
+
+.project-card__features li + li {
+  margin-top: 4px;
+}

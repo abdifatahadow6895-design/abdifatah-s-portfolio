@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-label="DASI LMS project screenshot placeholder">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0c4a6e"/>
+      <stop offset="100%" stop-color="#06101f"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#g)"/>
+  <rect x="48" y="48" width="544" height="264" rx="12" fill="none" stroke="#5eead4" stroke-width="2" stroke-dasharray="8 6" opacity="0.5"/>
+  <text x="320" y="172" text-anchor="middle" fill="#67e8f9" font-family="system-ui,sans-serif" font-size="22">DASI LMS</text>
+  <text x="320" y="204" text-anchor="middle" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="14">Add project screenshot</text>
+</svg>

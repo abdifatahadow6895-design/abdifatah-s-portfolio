@@ -1,4 +1,4 @@
-import { Code2, Database, Server, Settings2, type LucideIcon } from "lucide-react";
+import { Code2, Database, Network, Server, Shield, Wrench, type LucideIcon } from "lucide-react";
 import { skillGroups, type SkillGroupId } from "../data/skills";
 import "./Skills.css";
 
@@ -6,7 +6,9 @@ const icons: Record<SkillGroupId, LucideIcon> = {
   frontend: Code2,
   backend: Server,
   databases: Database,
-  devops: Settings2,
+  cybersecurity: Shield,
+  networking: Network,
+  devtools: Wrench,
 };
 
 export default function Skills() {
@@ -16,8 +18,8 @@ export default function Skills() {
         <p className="eyebrow">Technical skills</p>
         <h2 id="skills-title">Full Stack expertise across the entire development lifecycle</h2>
         <p>
-          Proficiency in modern frontend and backend technologies, databases, DevOps tools, and best practices for
-          building production-ready applications.
+          Frontend and backend development, databases, cybersecurity fundamentals, networking and operating systems, and
+          the tools I use daily to ship and secure software.
         </p>
       </header>
       <div className="skills__grid">

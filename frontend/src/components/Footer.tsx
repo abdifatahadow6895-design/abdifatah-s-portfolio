@@ -11,6 +11,8 @@ const links: FooterLink[] = [
   { href: "#about", label: "About" },
   { href: "#skills", label: "Skills" },
   { href: "#projects", label: "Projects" },
+  { href: "#deployments", label: "Live Deployments" },
+  { href: "#cybersecurity", label: "Cybersecurity" },
   { href: "#contact", label: "Contact" },
 ];
 

@@ -35,7 +35,7 @@ export const profile: Profile = {
   firstName: "Abdifatah",
   lastName: "Hussein Bashir",
   initials: "AH",
-  title: "Full Stack Software Engineer",
+  title: "Full-Stack Software Developer | Cybersecurity Enthusiast",
   location: "Garissa, Kenya",
   email: "abdifatnadow6895@gmail.com",
   phone: "+254 722381031",
@@ -46,7 +46,7 @@ export const profile: Profile = {
   resumeDownloadName: "Abdifatah-Hussein-Bashir-CV.png",
   availability: "Available for opportunities",
   intro:
-    "I build premium full-stack web applications with modern technologies — from responsive React frontends to scalable Node.js backends. Passionate about clean architecture, exceptional UX, and delivering production-ready digital products.",
+    "I build useful full-stack software systems with React, TypeScript, and Node.js — from responsive interfaces to REST APIs and databases. Alongside development, I am actively growing my cybersecurity skills through structured learning and hands-on labs in networking, ethical hacking, and web application security.",
   socials: [
     { id: "github", label: "GitHub", href: "https://github.com/abdifatnadow6895" },
     { id: "linkedin", label: "LinkedIn", href: "https://linkedin.com/in/abdifatah" },
@@ -59,6 +59,8 @@ export const navLinks: NavLink[] = [
   { id: "skills", label: "Skills" },
   { id: "experience", label: "Experience" },
   { id: "projects", label: "Projects" },
+  { id: "deployments", label: "Live Deployments" },
+  { id: "cybersecurity", label: "Cybersecurity" },
   { id: "testimonials", label: "Testimonials" },
   { id: "contact", label: "Contact" },
 ];

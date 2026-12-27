@@ -1,4 +1,10 @@
-export type SkillGroupId = "frontend" | "backend" | "databases" | "devops";
+export type SkillGroupId =
+  | "frontend"
+  | "backend"
+  | "databases"
+  | "cybersecurity"
+  | "networking"
+  | "devtools";
 
 export interface Skill {
   name: string;
@@ -21,11 +27,12 @@ export const skillGroups: SkillGroup[] = [
     id: "frontend",
     title: "Frontend",
     skills: [
-      { name: "React", level: 95 },
-      { name: "TypeScript", level: 90 },
+      { name: "HTML", level: 96 },
+      { name: "CSS", level: 96 },
       { name: "JavaScript", level: 92 },
+      { name: "TypeScript", level: 90 },
+      { name: "React", level: 95 },
       { name: "Tailwind CSS", level: 88 },
-      { name: "HTML5 / CSS3", level: 96 },
     ],
   },
   {
@@ -35,8 +42,6 @@ export const skillGroups: SkillGroup[] = [
       { name: "Node.js", level: 92 },
       { name: "Express.js", level: 90 },
       { name: "REST APIs", level: 94 },
-      { name: "JWT Auth", level: 88 },
-      { name: "WebSockets", level: 80 },
     ],
   },
   {
@@ -44,20 +49,45 @@ export const skillGroups: SkillGroup[] = [
     title: "Databases",
     skills: [
       { name: "MongoDB", level: 89 },
-      { name: "MySQL", level: 85 },
-      { name: "PostgreSQL", level: 78 },
       { name: "Mongoose", level: 82 },
+      { name: "MySQL", level: 85 },
     ],
   },
   {
-    id: "devops",
-    title: "DevOps & Tools",
+    id: "cybersecurity",
+    title: "Cybersecurity",
     skills: [
-      { name: "Git & GitHub", level: 92 },
+      { name: "Ethical Hacking", level: 78 },
+      { name: "Web Application Security", level: 80 },
+      { name: "Penetration Testing Fundamentals", level: 72 },
+      { name: "Network Security", level: 79 },
+    ],
+  },
+  {
+    id: "networking",
+    title: "Networking and Operating Systems",
+    skills: [
+      { name: "TCP/IP", level: 84 },
+      { name: "DNS", level: 82 },
+      { name: "HTTP/HTTPS", level: 90 },
+      { name: "IP Addressing", level: 82 },
       { name: "Linux", level: 85 },
+      { name: "Ubuntu", level: 84 },
+      { name: "Kali Linux", level: 80 },
+      { name: "Windows", level: 82 },
+      { name: "WSL", level: 86 },
+    ],
+  },
+  {
+    id: "devtools",
+    title: "Development Tools",
+    skills: [
+      { name: "Git", level: 92 },
+      { name: "GitHub", level: 92 },
       { name: "VS Code", level: 90 },
+      { name: "Cursor", level: 88 },
+      { name: "npm", level: 90 },
       { name: "Postman", level: 80 },
-      { name: "Vercel / Netlify", level: 88 },
     ],
   },
 ];
@@ -67,28 +97,21 @@ export const aboutTags: string[] = [
   "TypeScript",
   "JavaScript",
   "Tailwind CSS",
-  "HTML5",
-  "CSS3",
   "Node.js",
   "Express.js",
   "REST APIs",
-  "JWT Authentication",
-  "WebSockets",
   "MongoDB",
   "MySQL",
-  "PostgreSQL",
+  "Ethical Hacking",
+  "Web App Security",
+  "Linux",
   "Git",
   "GitHub",
-  "Linux",
-  "VS Code",
-  "Postman",
-  "Vercel",
-  "Netlify",
 ];
 
 export const stats: Stat[] = [
   { value: "2+", label: "Years Coding" },
-  { value: "10+", label: "Projects Built" },
+  { value: "4", label: "Development Projects" },
   { value: "8+", label: "Technologies" },
   { value: "5+", label: "Certifications" },
 ];

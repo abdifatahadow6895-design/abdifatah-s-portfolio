@@ -19,8 +19,8 @@ export const experience: ExperienceItem[] = [
   {
     id: "lead",
     title: "Full Stack Software Developer",
-    company: "Lead Solutions",
-    dates: "September 2024 — Present",
+    company: "LuulSolutions",
+    dates: "April2025 — Present",
     badge: "Full-time",
     bullets: [
       "Architect and develop full-stack web applications using React, TypeScript, Node.js, Express.js, and MongoDB, delivering scalable solutions for clients.",
@@ -34,7 +34,7 @@ export const experience: ExperienceItem[] = [
     id: "fastack",
     title: "Full Stack Software Engineering Intern",
     company: "Fastack Tech",
-    dates: "May 2024 — August 2024",
+    dates: "May 2026 — August 2026",
     badge: "Internship",
     bullets: [
       "Developed and maintained full-stack features using React, TypeScript, Node.js, and Express.js under the guidance of senior engineers.",
@@ -49,7 +49,7 @@ export const experience: ExperienceItem[] = [
 export const timeline: TimelineItem[] = [
   {
     id: "bootcamp",
-    year: "2024 — Present",
+    year: "2025 — 2026",
     title: "Full-Stack Web Development",
     place: "Online Learning & Bootcamps",
     detail:
@@ -57,9 +57,9 @@ export const timeline: TimelineItem[] = [
   },
   {
     id: "start",
-    year: "2023",
+    year: "2025",
     title: "Started Programming Journey",
-    place: "Self-Taught Developer",
+    place: "Fasttrack Tech Academy",
     detail:
       "Began learning programming fundamentals with JavaScript, HTML, CSS, and gradually expanded into full-stack development with modern frameworks and tools.",
   },

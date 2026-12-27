@@ -8,6 +8,8 @@ import Github from "./components/Github";
 import Hero from "./components/Hero";
 import Loader from "./components/Loader";
 import Navbar from "./components/Navbar";
+import CybersecurityJourney from "./components/CybersecurityJourney";
+import LiveDeployments from "./components/LiveDeployments";
 import Projects from "./components/Projects";
 import Services from "./components/Services";
 import Skills from "./components/Skills";
@@ -36,6 +38,8 @@ export default function App() {
         <Experience />
         <Timeline />
         <Projects />
+        <LiveDeployments />
+        <CybersecurityJourney />
         <Services />
         <Certifications />
         <Testimonials />

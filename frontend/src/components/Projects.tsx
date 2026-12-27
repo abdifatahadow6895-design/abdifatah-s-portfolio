@@ -1,5 +1,5 @@
 import { ExternalLink } from "lucide-react";
-import { projects } from "../data/projects";
+import { projectStatusLabels, projects } from "../data/projects";
 import "./Projects.css";
 
 function GitHubIcon() {
@@ -17,22 +17,38 @@ export default function Projects() {
   return (
     <section className="section" id="projects" aria-labelledby="projects-title">
       <header>
-        <p className="eyebrow">Portfolio projects</p>
-        <h2 id="projects-title">Full-stack applications built with modern technologies</h2>
+        <p className="eyebrow">Development projects</p>
+        <h2 id="projects-title">Software systems I have built and am building</h2>
         <p>
-          Each project demonstrates expertise in frontend, backend, database design, and production deployment — from
-          concept to delivery.
+          Focused applications across education, enterprise administration, personal branding, and healthcare — each with
+          clear scope, modern tooling, and room to grow.
         </p>
       </header>
       <div className="projects__grid">
         {projects.map((project) => (
           <article className="project-card panel" key={project.id}>
+            <div className="project-card__media">
+              <img src={project.image} alt={project.imageAlt} loading="lazy" width={640} height={360} />
+            </div>
             <div className="project-card__top">
               <span className="project-card__icon" aria-hidden="true" />
-              <span className="project-card__category">{project.category}</span>
+              <div className="project-card__meta">
+                <span className="project-card__category">{project.category}</span>
+                <span className={`project-card__status project-card__status--${project.status}`}>
+                  {projectStatusLabels[project.status]}
+                </span>
+              </div>
             </div>
             <h3>{project.title}</h3>
             <p>{project.description}</p>
+            <div className="project-card__features">
+              <p className="project-card__features-label">Main features</p>
+              <ul>
+                {project.features.map((feature) => (
+                  <li key={feature}>{feature}</li>
+                ))}
+              </ul>
+            </div>
             <div className="project-card__tags">
               {project.tech.map((tag) => (
                 <span key={tag}>{tag}</span>
@@ -41,12 +57,19 @@ export default function Projects() {
             <div className="project-card__actions">
               <a href={project.github} target="_blank" rel="noreferrer">
                 <GitHubIcon />
-                Source Code
+                Repository
               </a>
-              <span>
-                <ExternalLink size={15} />
-                Live Demo Coming Soon
-              </span>
+              {project.demo ? (
+                <a href={project.demo} target="_blank" rel="noreferrer">
+                  <ExternalLink size={15} />
+                  Live demo
+                </a>
+              ) : (
+                <span>
+                  <ExternalLink size={15} />
+                  Live demo — add URL when deployed
+                </span>
+              )}
             </div>
           </article>
         ))}

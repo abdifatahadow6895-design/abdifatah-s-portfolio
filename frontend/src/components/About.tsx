@@ -9,10 +9,11 @@ export default function About() {
       <article className="about panel">
         <div>
           <p className="eyebrow">About me</p>
-          <h2 id="about-title">Full Stack Software Engineer crafting modern digital experiences</h2>
+          <h2 id="about-title">{profile.title}</h2>
           <p>
-            I am a passionate Full Stack Software Engineer dedicated to building scalable, high-performance web
-            applications with clean architecture and exceptional user experiences.
+            I am a full-stack software developer focused on building practical systems that solve real problems — from
+            learning platforms and school administration tools to this portfolio. I care about clean code, clear APIs,
+            and interfaces people can actually use.
           </p>
         </div>
         <div className="about__detail">
@@ -22,9 +23,9 @@ export default function About() {
             with Express.js and MongoDB, I deliver production-ready solutions that scale.
           </p>
           <p>
-            My expertise spans the entire MERN stack plus MySQL, RESTful API design, JWT authentication, Git workflows,
-            and Linux environments. I&apos;m passionate about writing clean, maintainable code and creating intuitive user
-            experiences that drive real business value.
+            My stack centers on React, TypeScript, Node.js, Express, MongoDB, and MySQL. In parallel, I am building a
+            cybersecurity foundation through completed work in networking, Linux, ethical hacking, and web application
+            security, with penetration testing methodology currently in progress.
           </p>
           <div className="about__tags">
             {aboutTags.map((tag) => (
