@@ -1,7 +1,5 @@
 import { Code2, Database, Network, Server, Shield, Wrench, type LucideIcon } from "lucide-react";
 import { skillGroups, type SkillGroupId } from "../data/skills";
-import "./Skills.css";
-
 const icons: Record<SkillGroupId, LucideIcon> = {
   frontend: Code2,
   backend: Server,

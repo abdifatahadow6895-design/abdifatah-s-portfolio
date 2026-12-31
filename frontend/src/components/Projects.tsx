@@ -1,4 +1,5 @@
 import { ExternalLink } from "lucide-react";
+import { EXTERNAL_LINK_REL } from "../data/profile";
 import { projectStatusLabels, projects } from "../data/projects";
 import "./Projects.css";
 
@@ -55,12 +56,19 @@ export default function Projects() {
               ))}
             </div>
             <div className="project-card__actions">
-              <a href={project.github} target="_blank" rel="noreferrer">
-                <GitHubIcon />
-                Repository
-              </a>
+              {project.github ? (
+                <a href={project.github} target="_blank" rel={EXTERNAL_LINK_REL} aria-label={`${project.title} on GitHub`}>
+                  <GitHubIcon />
+                  Repository
+                </a>
+              ) : (
+                <span>
+                  <GitHubIcon />
+                  Repository — add URL when published
+                </span>
+              )}
               {project.demo ? (
-                <a href={project.demo} target="_blank" rel="noreferrer">
+                <a href={project.demo} target="_blank" rel={EXTERNAL_LINK_REL}>
                   <ExternalLink size={15} />
                   Live demo
                 </a>

@@ -1,7 +1,6 @@
 import { useState } from "react";
 import { ChevronDown } from "lucide-react";
 import { faqs } from "../data/services";
-import "./Faq.css";
 
 export default function Faq() {
   const [open, setOpen] = useState<string>(faqs[0]?.id ?? "");

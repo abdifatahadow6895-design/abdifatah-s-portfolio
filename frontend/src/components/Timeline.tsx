@@ -1,5 +1,4 @@
 import { timeline } from "../data/experience";
-import "./Timeline.css";
 
 export default function Timeline() {
   return (

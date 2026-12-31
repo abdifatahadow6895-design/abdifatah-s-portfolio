@@ -1,5 +1,4 @@
 import { services } from "../data/services";
-import "./Services.css";
 
 export default function Services() {
   return (

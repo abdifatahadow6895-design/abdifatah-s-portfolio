@@ -1,8 +1,6 @@
 import { Download } from "lucide-react";
 import { profile } from "../data/profile";
 import { aboutTags, stats } from "../data/skills";
-import "./About.css";
-
 export default function About() {
   return (
     <section className="section" id="about" aria-labelledby="about-title">

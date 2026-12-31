@@ -1,5 +1,4 @@
 import { experience } from "../data/experience";
-import "./Experience.css";
 
 export default function Experience() {
   return (

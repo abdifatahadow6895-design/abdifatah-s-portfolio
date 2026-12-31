@@ -1,8 +1,6 @@
 import { useEffect, useState } from "react";
 import { FileText, Menu, X } from "lucide-react";
 import { navLinks, profile } from "../data/profile";
-import "./Navbar.css";
-
 export default function Navbar() {
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);

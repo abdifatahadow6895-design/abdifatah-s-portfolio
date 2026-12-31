@@ -1,4 +1,4 @@
-export type SocialId = "github" | "linkedin" | "email";
+export type SocialId = "github" | "linkedin" | "email" | "whatsapp";
 
 export interface SocialLink {
   id: SocialId;
@@ -22,6 +22,7 @@ export interface Profile {
   phone: string;
   phoneHref: string;
   whatsapp: string;
+  githubProfile: string;
   image: string;
   resumeUrl: string;
   resumeDownloadName: string;
@@ -29,6 +30,8 @@ export interface Profile {
   intro: string;
   socials: SocialLink[];
 }
+
+export const EXTERNAL_LINK_REL = "noopener noreferrer";
 
 export const profile: Profile = {
   name: "Abdifatah Hussein Bashir",
@@ -41,6 +44,7 @@ export const profile: Profile = {
   phone: "+254 722381031",
   phoneHref: "tel:+254722381031",
   whatsapp: "https://wa.me/254722381031",
+  githubProfile: "https://github.com/abdifatahadow6895-design",
   image: "/profile.jpg",
   resumeUrl: "/Abdifatah-Hussein-Bashir-CV.png",
   resumeDownloadName: "Abdifatah-Hussein-Bashir-CV.png",
@@ -48,7 +52,8 @@ export const profile: Profile = {
   intro:
     "I build useful full-stack software systems with React, TypeScript, and Node.js — from responsive interfaces to REST APIs and databases. Alongside development, I am actively growing my cybersecurity skills through structured learning and hands-on labs in networking, ethical hacking, and web application security.",
   socials: [
-    { id: "github", label: "GitHub", href: "https://github.com/abdifatnadow6895" },
+    { id: "github", label: "GitHub profile", href: "https://github.com/abdifatahadow6895-design" },
+    { id: "whatsapp", label: "Chat on WhatsApp", href: "https://wa.me/254722381031" },
     { id: "linkedin", label: "LinkedIn", href: "https://linkedin.com/in/abdifatah" },
     { id: "email", label: "Email", href: "mailto:abdifatnadow6895@gmail.com" },
   ],

@@ -1,6 +1,5 @@
 import { Quote } from "lucide-react";
 import { testimonials } from "../data/testimonials";
-import "./Testimonials.css";
 
 export default function Testimonials() {
   return (

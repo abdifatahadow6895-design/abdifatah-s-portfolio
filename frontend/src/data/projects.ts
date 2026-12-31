@@ -14,8 +14,6 @@ export interface Project {
   status: ProjectStatus;
 }
 
-const PLACEHOLDER_REPO = "https://github.com/abdifatnadow6895"; // Replace with each project's repository URL
-
 export const projects: Project[] = [
   {
     id: "dasi-lms",
@@ -33,7 +31,7 @@ export const projects: Project[] = [
     tech: ["React", "TypeScript", "Node.js", "Express.js", "MongoDB", "Mongoose"],
     image: "/images/project-dasi.svg",
     imageAlt: "Screenshot placeholder for the DASI Learning Management System",
-    github: PLACEHOLDER_REPO,
+    github: "",
     demo: "",
     status: "completed",
   },
@@ -53,7 +51,7 @@ export const projects: Project[] = [
     tech: ["React", "TypeScript", "Node.js", "Express.js", "MongoDB", "REST APIs"],
     image: "/images/project-school.svg",
     imageAlt: "Screenshot placeholder for the School Management System",
-    github: PLACEHOLDER_REPO,
+    github: "",
     demo: "",
     status: "completed",
   },
@@ -93,7 +91,7 @@ export const projects: Project[] = [
     tech: ["React", "TypeScript", "Node.js", "Express.js", "MongoDB"],
     image: "/images/project-hospital.svg",
     imageAlt: "Screenshot placeholder for the Hospital Management System",
-    github: PLACEHOLDER_REPO,
+    github: "",
     demo: "",
     status: "in-development",
   },

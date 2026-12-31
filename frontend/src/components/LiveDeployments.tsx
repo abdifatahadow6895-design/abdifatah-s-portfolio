@@ -1,4 +1,5 @@
 import { Cloud, ExternalLink, Globe } from "lucide-react";
+import { EXTERNAL_LINK_REL } from "../data/profile";
 import { deploymentStatusLabels, deployments } from "../data/deployments";
 import "./LiveDeployments.css";
 
@@ -32,7 +33,7 @@ export default function LiveDeployments() {
                   <dt>Live URL</dt>
                   <dd>
                     {isLive ? (
-                      <a href={app.url} target="_blank" rel="noreferrer">
+                      <a href={app.url} target="_blank" rel={EXTERNAL_LINK_REL}>
                         {app.url}
                         <ExternalLink size={14} aria-hidden="true" />
                       </a>

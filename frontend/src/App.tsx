@@ -4,6 +4,7 @@ import Contact from "./components/Contact";
 import Experience from "./components/Experience";
 import Faq from "./components/Faq";
 import Footer from "./components/Footer";
+import WhatsAppFloat from "./components/WhatsAppFloat";
 import Github from "./components/Github";
 import Hero from "./components/Hero";
 import Loader from "./components/Loader";
@@ -48,6 +49,7 @@ export default function App() {
         <Contact />
       </main>
       <Footer />
+      <WhatsAppFloat />
     </div>
   );
 }

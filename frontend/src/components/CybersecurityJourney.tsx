@@ -52,7 +52,7 @@ function TopicCard({ topic }: { topic: CyberTopic }) {
       ) : null}
       {hasLabContent && topic.github !== undefined ? (
         topic.github ? (
-          <a className="cyber-card__link" href={topic.github} target="_blank" rel="noreferrer">
+          <a className="cyber-card__link" href={topic.github} target="_blank" rel="noopener noreferrer">
             <GitHubIcon />
             Lab notes on GitHub
           </a>
